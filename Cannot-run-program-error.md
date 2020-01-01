@@ -11,3 +11,5 @@ ln -s /usr/bin
 But, most likely this will only trade that error for another:
 
 “libiKVM64.jnilib” cannot be opened because the developer cannot be verified."
+
+At which point you can open System Preferences -> Security (General Tab) and click `Allow Anyway` next to the message about the jnlilib that was blocked.
