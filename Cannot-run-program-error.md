@@ -1,5 +1,5 @@
 
-This is the solution for the `Cannot run program "./jre/Contents/Home/bin/java": error=2, No such file or directory` error: 
+This is the solution for the `Cannot run program "./jre/Contents/Home/bin/java": error=2, No such file or directory` error when you try to launch a KVM console: 
 
 ```
 cd /Applications/IPMIView.app/Resources/IPMIView
