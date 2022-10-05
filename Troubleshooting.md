@@ -5,4 +5,4 @@ cd ~/Applications/IPMIView.app/Resources/IPMIView/
 java -jar IPMIView20.jar
 ```
 
-If you have issues with IMPIView using this method, please contact SuperMicro support. This means the problem is related to the app and your computer setup, not the wrapper.
+If you have issues with IMPIView using this method, please contact SuperMicro support. This means the problem is related to the java application and/or your computer setup, not this wrapper.
